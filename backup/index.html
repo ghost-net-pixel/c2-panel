@@ -1,22 +1,60 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Index of /backup</title>
+    <title>GhostNet Exfil // Evidence</title>
     <style>
-        body { background-color: #0a0a0a; color: #00ff41; font-family: 'Courier New', monospace; padding: 40px; }
-        h1 { border-bottom: 1px solid #333; padding-bottom: 10px; }
-        .file-list { list-style-type: none; padding: 0; }
-        .file-list li { margin: 15px 0; }
-        a { color: #00bfff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .warning { color: #ff3333; margin-top: 50px; border: 1px dashed #ff3333; padding: 10px; display: inline-block;}
+        body { 
+            background-color: #0a0a0a; 
+            color: #00ff41; 
+            font-family: 'Courier New', monospace; 
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            padding: 40px; 
+        }
+        h1 { color: #ff3333; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .image-container {
+            border: 2px solid #333;
+            padding: 10px;
+            background: #000;
+            box-shadow: 0 0 20px rgba(255, 51, 51, 0.2);
+            margin-bottom: 20px;
+        }
+        img {
+            max-width: 800px;
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .download-btn {
+            background-color: #ff3333;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        .download-btn:hover { background-color: #cc0000; }
+        .warning {
+            margin-top: 30px;
+            color: #ff3333;
+            border: 1px dashed #ff3333;
+            padding: 15px;
+            background: rgba(255, 51, 51, 0.05);
+        }
     </style>
 </head>
 <body>
-    <h1>Index of /backup</h1>
-    <ul class="file-list">
-        <li>📄 <a href="evidence.jpg">evidence.jpg</a> (2.4 MB)</li>
-    </ul>
+    <h1>EXFILTRATED EVIDENCE FOUND</h1>
+    
+    <div class="image-container">
+        <!-- This displays the image directly on the page -->
+        <img src="evidence.jpg" alt="Evidence Image">
+    </div>
+
+    <!-- This is the clickable download link -->
+    <a href="evidence.jpg" download class="download-btn">[ DOWNLOAD EVIDENCE.JPG ]</a>
     
     <div class="warning">
         [WARNING] IR team is closing in. Wipe this server after downloading the evidence.
